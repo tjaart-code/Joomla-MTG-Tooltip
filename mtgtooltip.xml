@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="content" method="upgrade">
+    <name>Content - MTG Tooltip</name>
+    <version>1.0.0</version>
+    <description>Shows the card image when hovering over lines such as "1x Sol Ring". Card data and images from Scryfall.</description>
+    <namespace path="src">HomeLab\Plugin\Content\MtgTooltip</namespace>
+    <files>
+        <folder plugin="mtgtooltip">services</folder>
+        <folder>src</folder>
+    </files>
+    <media destination="plg_content_mtgtooltip" folder="media">
+        <folder>js</folder>
+        <folder>css</folder>
+    </media>
+</extension>

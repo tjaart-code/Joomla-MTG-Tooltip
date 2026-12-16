@@ -1,0 +1,5 @@
+.mtg-card { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.mtg-tip { position: fixed; z-index: 10000; width: 244px; min-height: 40px; pointer-events: none; }
+.mtg-tip[hidden] { display: none; }
+.mtg-tip img { display: block; width: 100%; height: auto; aspect-ratio: 488 / 680; border-radius: 4.75% / 3.5%; box-shadow: 0 8px 24px rgb(0 0 0 / .45); }
+.mtg-tip:not(:has(img)) { padding: 8px 12px; background: #222; color: #fff; border-radius: 6px; }
